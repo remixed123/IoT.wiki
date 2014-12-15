@@ -13,7 +13,7 @@ This can be performed from the Azure Management Portal or from within Visual Stu
 * From the Azure Management Portal - http://azure.microsoft.com/en-us/documentation/articles/web-sites-create-deploy/
 * From within Visual Studio - http://azure.microsoft.com/en-us/documentation/articles/web-sites-dotnet-get-started/
 
-### SQL Server
+### Create SQL Server Tables
 
 Create an Azure SL Database and then create 2 tables using the below sql.
 
@@ -29,7 +29,7 @@ Create an event hub
 
 Create an Event Hub
 
-### Stream Analytics
+### Create Stream Analytics Jobs
 
 Create 2 Stream Analytics' Jobs
 
