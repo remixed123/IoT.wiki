@@ -6,7 +6,7 @@ You will find detailed instructions for reproducing the end to end IoT proof of 
 
 ### Solution Architecture
 
-The following image outline the solution architecture of the end to end IoT proof of concept. Some parts are yet to be detailed in this step by step example, however all the main components from the CC3200 LaunchPad through to Event Hubs and then to Stream Analytics, which data stored in SQL Database and viewed from a Website are complete.
+The following image outline the solution architecture of the end to end IoT proof of concept. Some parts are yet to be detailed in this step by step example, however all the main components from the CC3200 LaunchPad through to Event Hubs and then to Stream Analytics, with data stored in SQL Database and viewed from a Website are complete. Details on mobile services and machine learning are yet to be included.
 
 ![end to end Iot proof of concept solution architecture](http://ssmlwf.azurewebsites.net/AzureProcess3.png)
 
