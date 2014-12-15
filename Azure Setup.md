@@ -4,11 +4,15 @@
 
 **Azure Setup**
 
-1) Website
+1) Create Website
 
-Create an Azure Website
+This can be performed from the Azure Management Portal or from within Visual Studio:-
+* From the Azure Management Portal - http://azure.microsoft.com/en-us/documentation/articles/web-sites-create-deploy/
+* From within Visual Studio - http://azure.microsoft.com/en-us/documentation/articles/web-sites-dotnet-get-started/
 
-2) Event Hub
+2) Create Event Hub
+
+* 
 
 Create an Event Hub
 
