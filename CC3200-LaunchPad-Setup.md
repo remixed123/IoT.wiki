@@ -28,6 +28,6 @@
 1. Select the Erase and Update check boxes
 1. Select the top of the tree (CC31x Flash Setup Control) and then press program.
 
-**Additional Assistance:** [UniFlash Quicl Start Guide](http://processors.wiki.ti.com/index.php/CC31xx_%26_CC32xx_UniFlash_Quick_Start_Guide).
+**Additional Assistance:** [UniFlash QuicK Start Guide](http://processors.wiki.ti.com/index.php/CC31xx_%26_CC32xx_UniFlash_Quick_Start_Guide).
 
 **Note:** You can download your own Certificate from a browser or from the Certificate Manager in Windows. Azure uses the Baltimore CyberTrust Root. Details on how to perform these steps can be found [here](http://processors.wiki.ti.com/index.php/CC32xx_SSL_Demo_Application#CA_Certificate), at the bottom of the page.
