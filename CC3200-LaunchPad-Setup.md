@@ -14,18 +14,19 @@
 ### Edit main.c to reflect your Azure setup and Shared Access Token details
 
 1. Change #define EH_SERVER_NAME to #define <Your_EH_Server_Name>
-
-2.  Change #define POSTHEADER "POST /swiftsoftware-eh/messages HTTP/1.1\r\n" to #define POSTHEADER "POST /<Your_EH_Server_Name>/messages HTTP/1.1\r\n"
+1.  Change #define POSTHEADER "POST /swiftsoftware-eh/messages HTTP/1.1\r\n" to #define POSTHEADER "POST /<Your_EH_Server_Name>/messages HTTP/1.1\r\n"
+1. Change #define HOSTHEADER "Host: swiftsoftware-ns.servicebus.windows.net\r\n" to #define HOSTHEADER "Host: <You_Service_Bus_Name_Space.servicebus.windows.net\r\n"
+#define AUTHHEADER "Authorization: SharedAccessSignature sr=swiftsoftware-ns.servicebus.windows.net&sig=6sIkgCiaNbK9R0XEpsKJcQ2Clv8MUMVdQfEVQP09WkM%3d&se=1733661915&skn=EventHubPublisher\r\n" to #define AUTHHEADER "Authorization: SharedAccessSignature sr=<Your_Service_Bus_Name_Space>.servicebus.windows.net&sig=<Your_Shared_Access_Token>&se=1733661915&skn=<Your_Eventhub_Shared_Access_Policy>\r\n"
 
 ### Save the Certificate Authority on the CC3200 Flash
 
 1. * Use the certificate authority file "azurecacert.cer" which is located [here](https://github.com/remixed123/IoT/tree/master/CC3200).
-1. * Start UniFlash for the CC3200/CC3100
-1. * In Uniflash, click the "add file" option.
-1. * Name the file to /cert/azurecacert.der
-1. * In the Url field browser to the location of were you have stored azurecacert.cer 
-1. * Select the Erase and Update check boxes
-1. * Select the top of the tree (CC31x Flash Setup Control) and then press program.
+1. Start UniFlash for the CC3200/CC3100
+1. In Uniflash, click the "add file" option.
+1. Name the file to /cert/azurecacert.der
+1. In the Url field browser to the location of were you have stored azurecacert.cer 
+1. Select the Erase and Update check boxes
+1. Select the top of the tree (CC31x Flash Setup Control) and then press program.
 
 **Additional Assistance:** [UniFlash Quicl Start Guide](http://processors.wiki.ti.com/index.php/CC31xx_%26_CC32xx_UniFlash_Quick_Start_Guide).
 
