@@ -15,7 +15,7 @@ This can be performed from the Azure Management Portal or from within Visual Stu
 
 ### Create SQL Server Tables
 
-Create an Azure SL Database and then create 2 tables using the below sql.
+Create an Azure SQL Database and then create 2 tables using the below sql statements.
 
 **SQL to Create Processed Telemetry Table**
 
@@ -25,9 +25,7 @@ Create an Azure SL Database and then create 2 tables using the below sql.
 
 ### Create Event Hub
 
-Create an event hub
-
-Create an Event Hub
+Create an event hub, making sure you create a Shared access policy with Managed, Send, Listen selected and call it EventHubPublisher. 
 
 ### Create Stream Analytics Jobs
 
