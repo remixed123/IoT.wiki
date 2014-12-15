@@ -8,12 +8,15 @@
 **Setup Steps**
 
 1. Generating Shared Access Token
+
 * Use the code provided in the Repository [here](https://github.com/remixed123/IoT/blob/master/CC3200/SAS_Token_Creation_Code.txt), to generate a Shared Access Token.
 
 2. Edit main.c to reflect your Azure setup and Shared Access Token details
+
 * Change #define EH_SERVER_NAME to #define <Your_EH_Server_Name>
 * Change #define POSTHEADER "POST /swiftsoftware-eh/messages HTTP/1.1\r\n" to #define POSTHEADER "POST /<Your_EH_Server_Name>/messages HTTP/1.1\r\n"
 
 3. Save the Certificate Authority on the CC3200 Flash
+
 * Start UniFlash
 * 
