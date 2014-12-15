@@ -19,15 +19,15 @@ Create an Azure SQL Database and then create 2 tables using the below sql statem
 
 **SQL to Create Processed Telemetry Table**
 
-CREATE TABLE [dbo].[ProcessedTelemetry](
-	[MessageType] [nvarchar](50) NULL,
-	[Temp] [float] NULL,
-	[Humidity] [int] NULL,
-	[Location] [nvarchar](50) NULL,
-	[Room] [nvarchar](50) NULL,
-	[Info] [nvarchar](100) NULL,
-	[EventEnqueuedUtcTime] [datetime2](7) NULL
-)
+`CREATE TABLE [dbo].[ProcessedTelemetry](`
+	`[MessageType] [nvarchar](50) NULL,`
+	`[Temp] [float] NULL,`
+	`[Humidity] [int] NULL,`
+	`[Location] [nvarchar](50) NULL,`
+	`[Room] [nvarchar](50) NULL,`
+	`[Info] [nvarchar](100) NULL,`
+	`[EventEnqueuedUtcTime] [datetime2](7) NULL`
+`)`
 
 **SQL to Create Averaged Telemetry Table**
 
