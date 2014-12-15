@@ -5,4 +5,5 @@
 * UniFlash for CC3100/CC3200 -http://processors.wiki.ti.com/index.php/CCS_UniFlash_-_CC3100/CC3200_Edition
 * CC3200 SDK and Firmware Update - http://www.ti.com/tool/cc3200sdk
 
+Setup Steps
 
