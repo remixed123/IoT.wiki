@@ -14,7 +14,7 @@
 ### Edit main.c to reflect your Azure setup and Shared Access Token details
 
 1. Open the SendToEventHub project in Code Composure Studio so that you can edit source code.
-1. Change #define EH_SERVER_NAME to #define <Your_EH_Server_Name>
+1. Change #define EH_SERVER_NAME to #define Your_EH_Server_Name
 1.  Change #define POSTHEADER "POST /swiftsoftware-eh/messages HTTP/1.1\r\n" to #define POSTHEADER "POST /Your_EH_Server_Name/messages HTTP/1.1\r\n"
 1. Change #define HOSTHEADER "Host: swiftsoftware-ns.servicebus.windows.net\r\n" to #define HOSTHEADER "Host: Your_Service_Bus_Name_Space.servicebus.windows.net\r\n"
 #define AUTHHEADER "Authorization: SharedAccessSignature sr=swiftsoftware-ns.servicebus.windows.net&sig=6sIkgCiaNbK9R0XEpsKJcQ2Clv8MUMVdQfEVQP09WkM%3d&se=1733661915&skn=EventHubPublisher\r\n" to #define AUTHHEADER "Authorization: SharedAccessSignature sr=Your_Service_Bus_Name_Space.servicebus.windows.net&sig=Your_Shared_Access_Token&se=1733661915&skn=Your_Eventhub_Shared_Access_Policy\r\n"
@@ -31,6 +31,6 @@
 1. Select the Erase and Update check boxes
 1. Select the top of the tree (CC31x Flash Setup Control) and then press program.
 
-**Additional Assistance:** [UniFlash QuicK Start Guide](http://processors.wiki.ti.com/index.php/CC31xx_%26_CC32xx_UniFlash_Quick_Start_Guide).
+**Additional Assistance:** [UniFlash Quick Start Guide](http://processors.wiki.ti.com/index.php/CC31xx_%26_CC32xx_UniFlash_Quick_Start_Guide).
 
 **Note:** You can download your own Certificate from a browser or from the Certificate Manager in Windows. Azure uses the Baltimore CyberTrust Root. Details on how to perform these steps can be found [here](http://processors.wiki.ti.com/index.php/CC32xx_SSL_Demo_Application#CA_Certificate), at the bottom of the page.
