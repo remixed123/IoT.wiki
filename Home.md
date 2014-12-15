@@ -2,13 +2,18 @@
 
 ### Introduction
 
-You will find detailed instructions for reproducing the end to end IoT proof of concept, built on Microsoft Azure Cloud Platform and the Texas Instruments CC3200 LaunchPad development board.
+You will find detailed instructions for reproducing the end to end IoT proof of concept, built on Microsoft Azure Cloud Platform and the Texas Instruments CC3200 LaunchPad development board. 
 
-There are 2 main technologies to setup to get this example working
-* Azure Setup Step - https://github.com/remixed123/IoT/wiki/Azure-Setup
-* CC3200 LaunchPad Setup Steps - https://github.com/remixed123/IoT/wiki/CC3200-LaunchPad-Setup
+### Based On The End to End
 
-If you are only interested in the CC3200 LaunchPad side of the example, you can use the default settings provided in the source code. This will then communicate with the Azure Cloud I have setup and you can then view the telemetry you send [here](http://ssmlwf.azurewebsites.net/sqldatabase/processedtelemetry) to determine if your have everything working. There is also a binary provided, which you can flash the CC3200 LaunchPad with.
+A website has been developed which displays much of the features, including the ability to perform certain tasks.
+
+* Website home page - http://ssmlwf.azurewebsites.net/
+* Send fake telemetry from webpage using AMQP - http://ssmlwf.azurewebsites.net/eventhub/eventhubamqp
+* Send fake telemetry from webpage using REST API - http://ssmlwf.azurewebsites.net/eventhub/eventhubrest
+* View processed telemetry - http://ssmlwf.azurewebsites.net/sqldatabase/processedtelemetry
+* View averaged telemetry - http://ssmlwf.azurewebsites.net/sqldatabase/averagetelemetry
+* Machine learning model - http://ssmlwf.azurewebsites.net/machinelearning/model
 
 ### Process Description
 
@@ -27,6 +32,14 @@ The following image outline the solution architecture of the end to end IoT proo
 ### Assumptions
 
 These instructions provide the details required to setup a reproduction of the end to end IoT example. However it is assumed that you are familiar with Microsoft Azure and the Texas Instruments CC3200 LaunchPad Developer Environments.
+
+## Setting Up Examples
+
+There are 2 main technologies to setup to get this example working
+* Azure Setup Step - https://github.com/remixed123/IoT/wiki/Azure-Setup
+* CC3200 LaunchPad Setup Steps - https://github.com/remixed123/IoT/wiki/CC3200-LaunchPad-Setup
+
+If you are only interested in the CC3200 LaunchPad side of the example, you can use the default settings provided in the source code. This will then communicate with the Azure Cloud I have setup and you can then view the telemetry you send [here](http://ssmlwf.azurewebsites.net/sqldatabase/processedtelemetry) to determine if your have everything working. There is also a binary provided, which you can flash the CC3200 LaunchPad with.
 
 ### Further Resources
 
