@@ -19,9 +19,30 @@ Create an Azure SQL Database and then create 2 tables using the below sql statem
 
 **SQL to Create Processed Telemetry Table**
 
+CREATE TABLE [dbo].[ProcessedTelemetry](
+	[MessageType] [nvarchar](50) NULL,
+	[Temp] [float] NULL,
+	[Humidity] [int] NULL,
+	[Location] [nvarchar](50) NULL,
+	[Room] [nvarchar](50) NULL,
+	[Info] [nvarchar](100) NULL,
+	[EventEnqueuedUtcTime] [datetime2](7) NULL
+)
+
 **SQL to Create Averaged Telemetry Table**
 
-
+`CREATE TABLE [dbo].[AverageTelemetry](`
+	`[ID] [int] IDENTITY(1,1) NOT NULL,`
+	`[StartTime] [datetime2](7) NULL,`
+	`[EndTime] [datetime2](7) NULL,`
+	`[AverageTemp] [float] NULL,`
+	`[AverageHumidity] [float] NULL,`
+	`[LogCount] [int] NULL,`
+ `CONSTRAINT [PrimaryKey_a97a20a9-3d36-4d59-82af-e5cb075a0b73] PRIMARY KEY CLUSTERED `
+`(`
+	`[ID] ASC`
+`)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON)`
+`)`
 
 ### Create Event Hub
 
@@ -43,13 +64,13 @@ A different query is required for each job.
 
 _Processed Telemetry Job Query_
 
-`SELECT EventEnqueuedUtcTime, MessageType, Location, Room, Temp, Humidity, Info FROM swiftsoftwareia`
+`SELECT EventEnqueuedUtcTime, MessageType, Location, Room, Temp, Humidity, Info FROM input1`
 
 _Averaged Telemetry Job Query_
 
 `SELECT DateAdd(minute,-5,System.TimeStamp) as StartTime, system.TimeStamp as EndTime, `
 `Avg(Temp) as AverageTemp, Avg(Humidity) as AverageHumidity, Count(*) as LogCount`
-    `FROM ehinput`
+    `FROM input2`
     `GROUP BY TumblingWindow(minute, 5)`
 
 **Output**
