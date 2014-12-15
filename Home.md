@@ -4,10 +4,9 @@
 
 You will find detailed instructions for reproducing the end to end IoT proof of concept, built on Microsoft Azure Cloud Platform and the Texas Instruments CC3200 LaunchPad development board. 
 
-### Based On The End to End
+### View Working Example
 
-A website has been developed which displays much of the features, including the ability to perform certain tasks.
-
+You can view a working example at the following links.
 * Website home page - http://ssmlwf.azurewebsites.net/
 * Send fake telemetry from webpage using AMQP - http://ssmlwf.azurewebsites.net/eventhub/eventhubamqp
 * Send fake telemetry from webpage using REST API - http://ssmlwf.azurewebsites.net/eventhub/eventhubrest
@@ -33,7 +32,7 @@ The following image outline the solution architecture of the end to end IoT proo
 
 These instructions provide the details required to setup a reproduction of the end to end IoT example. However it is assumed that you are familiar with Microsoft Azure and the Texas Instruments CC3200 LaunchPad Developer Environments.
 
-## Setting Up Examples
+### Setting Up The Examples
 
 There are 2 main technologies to setup to get this example working
 * Azure Setup Step - https://github.com/remixed123/IoT/wiki/Azure-Setup
