@@ -1,4 +1,4 @@
-# Welcome to the IoT wiki
+# Welcome to the IoT Wiki
 
 ### Description
 
@@ -27,23 +27,22 @@ The following resources will help you learn more about Microsoft Azure and the T
 * Excellent video introduction of the CC3200 LaunchPad - https://www.youtube.com/watch?v=KEERSpj3Gks
 * The Texas Instrument's CC3100/CC3200 Wiki - http://processors.wiki.ti.com/index.php/CC31xx_&_CC32xx
 
-Azure Event Hubs
-* Introduction video to Azure Event Hubs -
+**Azure Event Hubs**
+* Introduction video to Azure Event Hubs - http://channel9.msdn.com/Shows/Cloud+Cover/Episode-160-Event-Hubs-with-Elio-Damaggio
 
-Azure Stream Analytics
-* Introduction video to Azure Stream Analytics - 
+**Azure Stream Analytics**
+* Introduction video to Azure Stream Analytics - http://channel9.msdn.com/Shows/Azure-Friday/Introduction-to-Azure-Stream-Analytics-with-Santosh-Balasubramanian
 
-Azure Machine Learning
-* Introduction video to Azure Machine Learning - 
+**Azure Machine Learning**
+* Introduction video to Azure Machine Learning - http://channel9.msdn.com/Series/Getting-Started-with-Microsoft-Azure-Machine-Learning/01
 
-Azure Mobile Services
-* Introduction video to Azure Mobile Services
+**Azure Mobile Services**
+* Introduction video to Azure Mobile Services - http://channel9.msdn.com/Series/Windows-Azure-Mobile-Services/Introduction-to-Windows-Azure-Mobile-Services
 
 Azure Websites
-* Introduction video to Azure Websites - 
+* Introduction video to Azure Websites - http://channel9.msdn.com/Series/Microsoft-Azure-Fundamentals-Websites/01
 
 Azure SQL Database
-* Introduction video to Azure SQL Database - 
-
+* Introduction video to Azure SQL Database - http://channel9.msdn.com/events/TechEd/Europe/2014/DBI-B210
 
 
