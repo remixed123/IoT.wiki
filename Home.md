@@ -39,10 +39,10 @@ The following resources will help you learn more about Microsoft Azure and the T
 **Azure Mobile Services**
 * Introduction video to Azure Mobile Services - http://channel9.msdn.com/Series/Windows-Azure-Mobile-Services/Introduction-to-Windows-Azure-Mobile-Services
 
-Azure Websites
+**Azure Websites**
 * Introduction video to Azure Websites - http://channel9.msdn.com/Series/Microsoft-Azure-Fundamentals-Websites/01
 
-Azure SQL Database
+**Azure SQL Database**
 * Introduction video to Azure SQL Database - http://channel9.msdn.com/events/TechEd/Europe/2014/DBI-B210
 
 
