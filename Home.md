@@ -4,6 +4,12 @@
 
 You will find detailed instructions for reproducing the end to end IoT proof of concept, built on Microsoft Azure Cloud Platform and the Texas Instruments CC3200 LaunchPad development board.
 
+### Solution Architecture
+
+The following image outline the solution architecture of the end to end IoT proof of concept. Some parts are yet to be detailed in this step by step example, however all the main components from the CC3200 LaunchPad through to Event Hubs and then to Stream Analytics, which data stored in SQL Database and viewed from a Website are complete.
+
+![end to end Iot proof of concept solution architecture](http://ssmlwf.azurewebsites.net/AzureProcess3.png)
+
 ### Assumptions
 
 These instructions provide the details required to setup a reproduction of the end to end IoT example. However it is assumed that you are familiar with Microsoft Azure and the Texas Instruments CC3200 LaunchPad Developer Environments.
