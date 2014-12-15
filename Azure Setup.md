@@ -39,15 +39,15 @@ Both the inputs will be the same, they need to obtain data from the Event Hub cr
 
 
 
-**Query **
+**Query**
 
 A different query is required for each job.
 
-Processed Telemetry Job Query
+_Processed Telemetry Job Query_
 
 `SELECT EventEnqueuedUtcTime, MessageType, Location, Room, Temp, Humidity, Info FROM swiftsoftwareia`
 
-Averaged Telemetry Job Query
+_Averaged Telemetry Job Query_
 
 `SELECT DateAdd(minute,-5,System.TimeStamp) as StartTime, system.TimeStamp as EndTime, `
 `Avg(Temp) as AverageTemp, Avg(Humidity) as AverageHumidity, Count(*) as LogCount`
