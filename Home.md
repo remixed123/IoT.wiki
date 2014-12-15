@@ -1,8 +1,16 @@
 # Welcome to the IoT Wiki
 
-### Description
+### Introduction
 
 You will find detailed instructions for reproducing the end to end IoT proof of concept, built on Microsoft Azure Cloud Platform and the Texas Instruments CC3200 LaunchPad development board.
+
+There are 2 main technologies to setup to get this example working
+* Azure Setup Step - https://github.com/remixed123/IoT/wiki/Azure-Setup
+* CC3200 LaunchPad Setup Steps - https://github.com/remixed123/IoT/wiki/CC3200-LaunchPad-Setup
+
+If you are only interested in the CC3200 LaunchPad side of the example, you can use the default settings provided in the source code. This will then communicate with the Azure Cloud I have setup and you can then view the telemetry you send [here](http://ssmlwf.azurewebsites.net/sqldatabase/processedtelemetry) to determine if your have everything working. There is also a binary provided, which you can flash the CC3200 LaunchPad with.
+
+### Description
 
 ### Solution Architecture
 
@@ -44,5 +52,4 @@ The following resources will help you learn more about Microsoft Azure and the T
 
 **Azure SQL Database**
 * Introduction video to Azure SQL Database - http://channel9.msdn.com/events/TechEd/Europe/2014/DBI-B210
-
 
