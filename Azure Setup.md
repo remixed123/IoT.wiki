@@ -37,13 +37,17 @@ Create 2 Stream Analytics' Jobs with the following Input, Query and Output.
 
 Both the inputs will be the same, they need to obtain data from the Event Hub created in the previous step.
 
-**Query for the Processed Telemetry Job**
+
+
+**Query **
 
 A different query is required for each job.
 
+Processed Telemetry Job Query
+
 `SELECT EventEnqueuedUtcTime, MessageType, Location, Room, Temp, Humidity, Info FROM swiftsoftwareia`
 
-**Query for the Averaged Telemetry Job**
+Averaged Telemetry Job Query
 
 `SELECT DateAdd(minute,-5,System.TimeStamp) as StartTime, system.TimeStamp as EndTime, `
 `Avg(Temp) as AverageTemp, Avg(Humidity) as AverageHumidity, Count(*) as LogCount`
@@ -53,4 +57,3 @@ A different query is required for each job.
 **Output**
 
 Both outputs will be to the appropriate SQL Table, either ProcessedTelemetry or AveragedTelemetry tables.
-
