@@ -35,13 +35,13 @@ Create 2 Stream Analytics' Jobs
 
 **Query for the Processed Telemetry Job**
 
-SELECT EventEnqueuedUtcTime, MessageType, Location, Room, Temp, Humidity, Info FROM swiftsoftwareia
+`SELECT EventEnqueuedUtcTime, MessageType, Location, Room, Temp, Humidity, Info FROM swiftsoftwareia`
 
 **Query for the Averaged Telemetry Job**
 
-SELECT DateAdd(minute,-5,System.TimeStamp) as StartTime, system.TimeStamp as EndTime, 
-Avg(Temp) as AverageTemp, Avg(Humidity) as AverageHumidity, Count(*) as LogCount
-    FROM ehinput
-    GROUP BY TumblingWindow(minute, 5)
+`SELECT DateAdd(minute,-5,System.TimeStamp) as StartTime, system.TimeStamp as EndTime, `
+`Avg(Temp) as AverageTemp, Avg(Humidity) as AverageHumidity, Count(*) as LogCount`
+    `FROM ehinput`
+    `GROUP BY TumblingWindow(minute, 5)`
 
 
