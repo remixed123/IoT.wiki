@@ -31,9 +31,15 @@ Create an Event Hub
 
 ### Create Stream Analytics Jobs
 
-Create 2 Stream Analytics' Jobs
+Create 2 Stream Analytics' Jobs with the following Input, Query and Output.
+
+**Input**
+
+Both the inputs will be the same, they need to obtain data from the Event Hub created in the previous step.
 
 **Query for the Processed Telemetry Job**
+
+A different query is required for each job.
 
 `SELECT EventEnqueuedUtcTime, MessageType, Location, Room, Temp, Humidity, Info FROM swiftsoftwareia`
 
@@ -44,4 +50,7 @@ Create 2 Stream Analytics' Jobs
     `FROM ehinput`
     `GROUP BY TumblingWindow(minute, 5)`
 
+**Output**
+
+Both outputs will be to the appropriate SQL Table, either ProcessedTelemetry or AveragedTelemetry tables.
 
