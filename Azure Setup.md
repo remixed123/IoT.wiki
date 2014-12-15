@@ -4,23 +4,23 @@
 
 # **Azure Setup**
 
-## Create Website
+### Create Website
 
 This can be performed from the Azure Management Portal or from within Visual Studio:-
 * From the Azure Management Portal - http://azure.microsoft.com/en-us/documentation/articles/web-sites-create-deploy/
 * From within Visual Studio - http://azure.microsoft.com/en-us/documentation/articles/web-sites-dotnet-get-started/
 
-## Create Event Hub
+### Create Event Hub
 
 * 
 
 Create an Event Hub
 
-## Stream Analytic s
+### Stream Analytic s
 
 Create 2 Stream Analytics' Jobs
 
-## SQL Server
+### SQL Server
 
 Create an SQL Server Database
 
