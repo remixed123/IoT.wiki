@@ -12,9 +12,32 @@ These instructions provide the details required to setup a reproduction of the e
 
 The following resources will help you learn more about Microsoft Azure and the Texas Instruments CC3200 LaunchPad.
 
+**Microsoft Azure**
 * Microsoft Azure main website - http://azure.microsoft.com/en-gb/
 * Excellent video which introduced some of the basics of Microsoft Azure - https://www.youtube.com/watch?v=7V8HikBP1vQ
+
+**Texas Instruments CC3200 LaunchPad**
 * The Texas Instruments CC3200 LaunchPad Introduction - http://www.ti.com/ww/en/launchpad/launchpads-connected-cc3200-launchxl.html
 * Excellent video introduction of the CC3200 LaunchPad - https://www.youtube.com/watch?v=KEERSpj3Gks
 * The Texas Instrument's CC3100/CC3200 Wiki - http://processors.wiki.ti.com/index.php/CC31xx_&_CC32xx
+
+Azure Event Hubs
+* Introduction video to Azure Event Hubs -
+
+Azure Stream Analytics
+* Introduction video to Azure Stream Analytics - 
+
+Azure Machine Learning
+* Introduction video to Azure Machine Learning - 
+
+Azure Mobile Services
+* Introduction video to Azure Mobile Services
+
+Azure Websites
+* Introduction video to Azure Websites - 
+
+Azure SQL Database
+* Introduction video to Azure SQL Database - 
+
+
 
