@@ -4,26 +4,43 @@
 
 # **Azure Setup**
 
+It is preferable to setup all services at the same data center, so as to avoid incurring performance hit and data transfer charges.
+
 ### Create Website
 
 This can be performed from the Azure Management Portal or from within Visual Studio:-
 * From the Azure Management Portal - http://azure.microsoft.com/en-us/documentation/articles/web-sites-create-deploy/
 * From within Visual Studio - http://azure.microsoft.com/en-us/documentation/articles/web-sites-dotnet-get-started/
 
+### SQL Server
+
+Create an Azure SL Database and then create 2 tables using the below sql.
+
+**SQL to Create Processed Telemetry Table**
+
+**SQL to Create Averaged Telemetry Table**
+
+
+
 ### Create Event Hub
 
-* 
+Create an event hub
 
 Create an Event Hub
 
-### Stream Analytic s
+### Stream Analytics
 
 Create 2 Stream Analytics' Jobs
 
-### SQL Server
+**Query for the Processed Telemetry Job**
 
-Create an SQL Server Database
+SELECT EventEnqueuedUtcTime, MessageType, Location, Room, Temp, Humidity, Info FROM swiftsoftwareia
 
-Create 2 SQL Server Tables
+**Query for the Averaged Telemetry Job**
+
+SELECT DateAdd(minute,-5,System.TimeStamp) as StartTime, system.TimeStamp as EndTime, 
+Avg(Temp) as AverageTemp, Avg(Humidity) as AverageHumidity, Count(*) as LogCount
+    FROM ehinput
+    GROUP BY TumblingWindow(minute, 5)
 
 
