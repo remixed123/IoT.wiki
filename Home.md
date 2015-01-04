@@ -35,8 +35,10 @@ These instructions provide the details required to setup a reproduction of the e
 ### Setting Up The Examples
 
 There are 2 main technologies to setup to get this example working
-* Azure Setup Step - https://github.com/remixed123/IoT/wiki/Azure-Setup
-* CC3200 LaunchPad Setup Steps - https://github.com/remixed123/IoT/wiki/CC3200-LaunchPad-Setup
+
+* **Azure Setup Step** - https://github.com/remixed123/IoT/wiki/Azure-Setup
+
+* **CC3200 LaunchPad** Setup Steps - https://github.com/remixed123/IoT/wiki/CC3200-LaunchPad-Setup
 
 If you are only interested in the CC3200 LaunchPad side of the example, you can use the default settings provided in the source code. This will then communicate with the Azure Cloud I have setup and you can then view the telemetry you send [here](http://ssmlwf.azurewebsites.net/sqldatabase/processedtelemetry) to determine if your have everything working. There is also a binary provided, which you can flash the CC3200 LaunchPad with.
 
