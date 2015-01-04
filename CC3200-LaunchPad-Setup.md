@@ -10,8 +10,8 @@
 ### Generate Shared Access Token
 
 1. You will need to generate a SAS Token, this can be done 1 or 2 ways
-1. 1. Build the Visual Studio Project that contains a Windows Form Application with C# code available from  [here](https://github.com/remixed123/IoT/blob/master/CC3200/sastokengenerator)
-1. 1. Install and use the already built and published application from [here](https://github.com/remixed123/IoT/tree/master/CC3200/sastokengenerator/sastokengenerator/publish)Token.
+1.1. Build the Visual Studio Project that contains a Windows Form Application with C# code available from  [here](https://github.com/remixed123/IoT/blob/master/CC3200/sastokengenerator)
+1.1. Install and use the already built and published application from [here](https://github.com/remixed123/IoT/tree/master/CC3200/sastokengenerator/sastokengenerator/publish)Token.
 
 ### Edit main.c to reflect your Azure setup and Shared Access Token details
 
