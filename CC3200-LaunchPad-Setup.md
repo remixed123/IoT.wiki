@@ -9,7 +9,7 @@
 
 ### Generate Shared Access Token
 
-You will need to generate a SAS Token, this can be done 1 or 2 ways
+You will need to generate a SAS Token, this can be done using one of the following methods
 
 * Build the Visual Studio Project that contains a Windows Form Application with C# code available from  [here](https://github.com/remixed123/IoT/blob/master/CC3200/sastokengenerator) 
 
