@@ -10,11 +10,12 @@
 ### Generate Shared Access Token
 
 You will need to generate a SAS Token, this can be done 1 or 2 ways
-1. Build the Visual Studio Project that contains a Windows Form Application with C# code available from  [here](https://github.com/remixed123/IoT/blob/master/CC3200/sastokengenerator) 
+
+* Build the Visual Studio Project that contains a Windows Form Application with C# code available from  [here](https://github.com/remixed123/IoT/blob/master/CC3200/sastokengenerator) 
 
 OR
 
-1. Install and use the already built and published application from [here](https://github.com/remixed123/IoT/tree/master/CC3200/sastokengenerator/sastokengenerator/publish)Token.
+* Install and use the already built and published application from [here](https://github.com/remixed123/IoT/tree/master/CC3200/sastokengenerator/sastokengenerator/publish)Token.
 
 ### Edit main.c to reflect your Azure setup and Shared Access Token details
 
@@ -28,7 +29,7 @@ OR
 
 ### Save the Certificate Authority on the CC3200 Flash
 
-1. * Use the certificate authority file "azurecacert.cer" which is located [here](https://github.com/remixed123/IoT/tree/master/CC3200).
+1. Use the certificate authority file "azurecacert.cer" which is located [here](https://github.com/remixed123/IoT/tree/master/CC3200).
 1. Start UniFlash for the CC3200/CC3100
 1. In Uniflash, click the "add file" option.
 1. Name the file to /cert/azurecacert.der
