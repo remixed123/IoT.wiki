@@ -15,7 +15,7 @@ You will need to generate a SAS Token, this can be done using one of the followi
 
 OR
 
-* Install and use the already built and published application from [here](https://github.com/remixed123/IoT/tree/master/CC3200/sastokengenerator/sastokengenerator/publish)Token.
+* Install and use the already built and published application from [here](https://github.com/remixed123/IoT/tree/master/CC3200/sastokengenerator/sastokengenerator/publish)
 
 ### Edit main.c to reflect your Azure setup and Shared Access Token details
 
