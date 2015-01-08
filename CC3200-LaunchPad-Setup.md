@@ -31,7 +31,7 @@ OR
 
 Change the defines in the common.h of the CC3200 SDK to reflect your WiFi Router settings. common.h can be found in the common example in the example folder of the CC3200 SDK.
 
-`#define SSID_NAME           "YOUR_WIFI_ROUTER_SSID"    /* AP SSID */`
+`#define SSID_NAME           "YourWifiRouterSSID"    /* AP SSID */`
 
 `#define SECURITY_TYPE       SL_SEC_TYPE_WPA  /* Security type (OPEN or WEP or WPA*/`
 
@@ -50,3 +50,7 @@ Change the defines in the common.h of the CC3200 SDK to reflect your WiFi Router
 **Additional Assistance:** [UniFlash Quick Start Guide](http://processors.wiki.ti.com/index.php/CC31xx_%26_CC32xx_UniFlash_Quick_Start_Guide).
 
 **Note:** You can download your own Certificate from a browser or from the Certificate Manager in Windows. Azure uses the Baltimore CyberTrust Root. Details on how to perform these steps can be found [here](http://processors.wiki.ti.com/index.php/CC32xx_SSL_Demo_Application#CA_Certificate), at the bottom of the page.
+
+### Trouble Shooting
+
+You can connect via serial port and receive debug output. This is recommend should you have an issues as the debug output is quite comprehensive
