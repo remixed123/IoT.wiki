@@ -31,9 +31,9 @@ OR
 
 Change the settings in the common.h of the CC3200 SDK to reflect your WiFi Router settings.
 
-#define SSID_NAME           "YOUR_WIFI_ROUTER_SSID"    /* AP SSID */
-#define SECURITY_TYPE       SL_SEC_TYPE_WPA  /* Security type (OPEN or WEP or WPA*/
-#define SECURITY_KEY        "YourSecurePassword"     /* Password of the secured AP */
+'#define SSID_NAME           "YOUR_WIFI_ROUTER_SSID"    /* AP SSID */
+'#define SECURITY_TYPE       SL_SEC_TYPE_WPA  /* Security type (OPEN or WEP or WPA*/
+'#define SECURITY_KEY        "YourSecurePassword"     /* Password of the secured AP */
 
 ### Save the Certificate Authority on the CC3200 Flash
 
