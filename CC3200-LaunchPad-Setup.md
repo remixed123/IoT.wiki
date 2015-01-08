@@ -53,4 +53,4 @@ Change the defines in the common.h of the CC3200 SDK to reflect your WiFi Router
 
 ### Trouble Shooting
 
-You can connect via serial port and receive debug output. This is recommend should you have an issues as the debug output is quite comprehensive
+You can connect via serial port and receive debug output. This is recommended should you have any issues as the debug output is quite comprehensive.
