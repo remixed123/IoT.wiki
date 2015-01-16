@@ -31,7 +31,7 @@ OR
 
 To create a secure TLS socket the current time is required, this is obtained from an NTP Server. It is best to use one close to your geographically. The code includes some suggestions, you can also perform an Internet search to find one in your location.
 
-Search on "g_acSNTPserver[30]" to find where in the code the NTP Server details can be modified
+Search on "g_acSNTPserver[30]" in main.c to find where in the code the NTP Server details can be modified
 
 ### Edit common.h to reflect your WiFi Router Settings
 
