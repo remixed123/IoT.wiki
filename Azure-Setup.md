@@ -28,6 +28,12 @@ Create an Azure SQL Database and then create 2 tables using the below sql statem
 	`[Info] [nvarchar](100) NULL,`
 	`[EventEnqueuedUtcTime] [datetime2](7) NULL`
 `)`
+GO
+
+CREATE CLUSTERED INDEX [ProcessedTelemetry]
+    ON [dbo].[ProcessedTelemetry]([Location] ASC);
+GO
+
 
 **SQL to Create Averaged Telemetry Table**
 
