@@ -19,6 +19,8 @@ OR
 
 ### Edit main.c to reflect your Azure setup and Shared Access Token details
 
+The CCS project for the CC3200 LaunchPad can be found in the CC3200_Azure folder [here] (https://github.com/remixed123/IoT/tree/master/LaunchPads)
+
 1. Open the CC3200_Azure project in Code Composure Studio so that you can edit source code.
 1. Change `#define EH_SERVER_NAME` to `#define Your_EH_Server_Name`
 1.  Change `#define POSTHEADER "POST /swiftsoftware-eh/messages HTTP/1.1\r\n"` to `#define POSTHEADER "POST /Your_EH_Server_Name/messages HTTP/1.1\r\n"`
