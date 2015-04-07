@@ -11,15 +11,15 @@
 
 You will need to generate a SAS Token, this can be done using one of the following methods
 
-* Build the Visual Studio Project that contains a Windows Form Application with C# code available from  [here](https://github.com/remixed123/IoT/blob/master/CC3200/sastokengenerator) 
+* Build the Visual Studio Project that contains a Windows Form Application with C# code available from  [here](https://github.com/remixed123/IoT/tree/master/Security/sastokengenerator) 
 
 OR
 
-* Install and use the already built and published application from [here](https://github.com/remixed123/IoT/tree/master/CC3200/sastokengenerator/sastokengenerator/publish)
+* Install and use the already built and published application from [here](https://github.com/remixed123/IoT/tree/master/Security/sastokengenerator/sastokengenerator/publish)
 
 ### Edit main.c to reflect your Azure setup and Shared Access Token details
 
-1. Open the SendToEventHub project in Code Composure Studio so that you can edit source code.
+1. Open the CC3200_Azure project in Code Composure Studio so that you can edit source code.
 1. Change `#define EH_SERVER_NAME` to `#define Your_EH_Server_Name`
 1.  Change `#define POSTHEADER "POST /swiftsoftware-eh/messages HTTP/1.1\r\n"` to `#define POSTHEADER "POST /Your_EH_Server_Name/messages HTTP/1.1\r\n"`
 1. Change `#define HOSTHEADER "Host: swiftsoftware-ns.servicebus.windows.net\r\n"` to `#define HOSTHEADER "Host: Your_Service_Bus_Name_Space.servicebus.windows.net\r\n"`
@@ -45,7 +45,7 @@ Change the defines in the common.h of the CC3200 SDK to reflect your WiFi Router
 
 ### Save the Certificate Authority on the CC3200 Flash
 
-1. Use the certificate authority file "azurecacert.cer" which is located [here](https://github.com/remixed123/IoT/tree/master/CC3200).
+1. Use the certificate authority file "azurecacert.cer" which is located [here](https://github.com/remixed123/IoT/tree/master/Security).
 1. Start UniFlash for the CC3200/CC3100
 1. In Uniflash, click the "add file" option.
 1. Name the file to /cert/azurecacert.der
