@@ -45,7 +45,7 @@ Change the defines in the common.h of the CC3200 SDK to reflect your WiFi Router
 
 `#define SECURITY_KEY        "YourSecurePassword"     /* Password of the secured AP */`
 
-### Save the Certificate Authority on the CC3200 Flash
+### Save the Certificate Authority on the CC3100 Flash
 
 1. Remove the CC3100 BoosterPack from the MSP432 LaunchPad if currently connected.
 1. Connect the CC3100 BoosterPack to the CC3100 Advanced Emulation BoosterPack, making sure you align the white triangle in each board to each other.
