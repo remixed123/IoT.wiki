@@ -7,12 +7,12 @@ You will find detailed instructions for reproducing the end to end IoT proof of 
 ### View Working Example
 
 You can view a working example at the following links.
-* Website home page - http://ssmlwf.azurewebsites.net/
-* Send fake telemetry from webpage using AMQP - http://ssmlwf.azurewebsites.net/eventhub/eventhubamqp
-* Send fake telemetry from webpage using REST API - http://ssmlwf.azurewebsites.net/eventhub/eventhubrest
-* View processed telemetry - http://ssmlwf.azurewebsites.net/sqldatabase/processedtelemetry
-* View averaged telemetry - http://ssmlwf.azurewebsites.net/sqldatabase/averagetelemetry
-* Machine learning model - http://ssmlwf.azurewebsites.net/machinelearning/model
+* Website home page - http://www.azurelaunchpad.net/
+* Send fake telemetry from webpage using AMQP - http://www.azurelaunchpad.net/eventhub/eventhubamqp
+* Send fake telemetry from webpage using REST API - http://www.azurelaunchpad.net/eventhub/eventhubrest
+* View processed telemetry - http://www.azurelaunchpad.net/sqldatabase/processedtelemetry
+* View averaged telemetry - http://www.azurelaunchpad.net/sqldatabase/averagetelemetry
+* Machine learning model - http://www.azurelaunchpad.net/machinelearning/model
 
 ### Process Description
 
@@ -28,7 +28,7 @@ A predictive model is created using Azure Machine Learning and made available as
 
 The following image outline the solution architecture of the end to end IoT proof of concept. Some parts are yet to be detailed in this step by step example, however all the main components from the LaunchPad through to Event Hubs and then to Stream Analytics, with data stored in SQL Database and viewed from a Website are complete. Details on mobile services and machine learning are yet to be included.
 
-![end to end Iot proof of concept solution architecture](http://ssmlwf.azurewebsites.net/AzureProcess4.png)
+![end to end Iot proof of concept solution architecture](http://www.azurelaunchpad.net/AzureProcess4.png)
 
 ### Assumptions
 
@@ -45,7 +45,7 @@ There are 2 main technologies to setup to get this example working
 - CC3200 LaunchPad - https://github.com/remixed123/IoT/wiki/CC3200-LaunchPad-Setup
 - MSP432 LaunchPad - https://github.com/remixed123/IoT/wiki/MSP432-LaunchPad-Setup
 
-If you are only interested in the LaunchPad side of the example, you can use the default settings provided in the source code. This will then communicate with the Azure Cloud I have setup and you can then view the telemetry you send [here](http://ssmlwf.azurewebsites.net/sqldatabase/processedtelemetry) to determine if your have everything working. There is also a binary provided, which you can flash the LaunchPad with.
+If you are only interested in the LaunchPad side of the example, you can use the default settings provided in the source code. This will then communicate with the Azure Cloud I have setup and you can then view the telemetry you send [here](http://www.azurelaunchpad.net/sqldatabase/processedtelemetry) to determine if your have everything working. There is also a binary provided, which you can flash the LaunchPad with.
 
 ### Further Resources
 
